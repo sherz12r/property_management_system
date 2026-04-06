@@ -26,28 +26,28 @@ This application is ideal for managing residential or commercial properties, pro
 
 
 ### add expense Form
-![add expense Form](add expense.png)
+![add expense Form](add_expense.png)
 
 ### add property
-![add property](add property.png)
+![add property](add_property.png)
 
 ### add tanent info
-![add tanent info](add tanent.png)
+![add tanent info](add_tanent.png)
 
 ### all invoices-list
-![all invoices-list](all invoices.png)
+![all invoices-list](all_invoices.png)
 
 ### all properties
-![all properties](all properties.png)
+![all properties](all_properties.png)
 
 ### dashboard
 ![dashboard](dashboard.png)
 
 ### expense all
-![expense all](expense all.png)
+![expense all](expense_all.png)
 
 ### new invoice
-![new invoice](new invoice.png)
+![new invoice](new_invoice.png)
 
 ### tanents-info
 ![tanents-info](tanents.png)
